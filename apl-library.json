@@ -1,0 +1,20 @@
+{
+  "name": "qdflask",
+  "package": "qdflask",
+  "version": "1.0.0",
+  "title": "مكتبة qdflask — مكتبة qdflask للغة APL للغة APL",
+  "description": "مكتبة qdflask للغة APL. كلمات عربية للغة APL تلف حزمة qdflask.",
+  "entry": "qdflask_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qdflask"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qdflask"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qdflask"
+}
